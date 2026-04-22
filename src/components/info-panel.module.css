@@ -1,0 +1,14 @@
+.card {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  padding: 28px;
+  background:
+    linear-gradient(145deg, rgba(255, 255, 255, 0.98), rgba(248, 250, 255, 0.94)),
+    radial-gradient(circle at top right, rgba(33, 58, 120, 0.05), transparent 34%);
+}
+
+.card :global(.button) {
+  width: fit-content;
+  margin-top: 4px;
+}

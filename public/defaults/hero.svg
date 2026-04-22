@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#14233b"/>
+      <stop offset="100%" stop-color="#d5662f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#g)"/>
+  <circle cx="1220" cy="210" r="180" fill="#ffffff" fill-opacity=".08"/>
+  <circle cx="260" cy="700" r="220" fill="#ffffff" fill-opacity=".06"/>
+  <text x="120" y="420" fill="#fffdfa" font-size="76" font-family="Georgia, serif">Hero Sekolah</text>
+  <text x="120" y="490" fill="#fffdfa" font-size="30" font-family="Trebuchet MS, sans-serif">Placeholder banner publik</text>
+</svg>

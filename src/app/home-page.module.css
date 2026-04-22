@@ -1,0 +1,1106 @@
+.sectionHeading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 56px;
+  font-family: "Inter", var(--font-body), sans-serif;
+}
+
+.sectionHeadingCentered,
+.sectionHeadingCompact {
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.sectionHeading h2,
+.ctaPanel h2 {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", var(--font-headline), sans-serif;
+  font-size: clamp(2rem, 4vw, 3.75rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.sectionHeading h3 {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", var(--font-headline), sans-serif;
+  font-size: clamp(1.125rem, 2vw, 1.25rem);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.sectionHeading p,
+.ctaPanel > p {
+  max-width: 40rem;
+  margin: 0;
+  color: #64748b;
+  line-height: 1.75;
+}
+
+.inlineLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent-dark);
+  font-family: "Inter", var(--font-body), sans-serif;
+  font-weight: 500;
+}
+
+.inlineLink:hover {
+  color: var(--accent);
+}
+
+.galleryHeading {
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.heroHighlightsShell {
+  position: relative;
+  z-index: 8;
+  margin-top: -22px;
+  margin-bottom: 16px;
+}
+
+.heroHighlightsCard {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+  max-width: 860px;
+  margin: 0 auto;
+  border-radius: 28px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(27, 48, 93, 0.08);
+  box-shadow: 0 20px 38px rgba(15, 23, 42, 0.14);
+  backdrop-filter: blur(12px);
+}
+
+.heroHighlightItem {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 12px;
+  align-items: center;
+  min-height: 112px;
+  padding: 18px 20px;
+  position: relative;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.heroHighlightItem + .heroHighlightItem::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 20%;
+  bottom: 20%;
+  width: 1px;
+  background: rgba(100, 116, 139, 0.18);
+}
+
+.heroHighlightItem:hover {
+  background: linear-gradient(180deg, rgba(248, 250, 255, 0.92), rgba(239, 245, 255, 0.96));
+}
+
+.heroHighlightIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  color: #167c47;
+  background: linear-gradient(180deg, #f4fff9, #e4f8ed);
+  box-shadow: inset 0 0 0 1px rgba(22, 124, 71, 0.1);
+}
+
+.heroHighlightItem:nth-child(2) .heroHighlightIcon {
+  color: #d18b1f;
+  background: linear-gradient(180deg, #fff9ef, #fff1d8);
+  box-shadow: inset 0 0 0 1px rgba(209, 139, 31, 0.1);
+}
+
+.heroHighlightItem:nth-child(3) .heroHighlightIcon {
+  color: #1d5a9b;
+  background: linear-gradient(180deg, #f1f8ff, #dfedff);
+  box-shadow: inset 0 0 0 1px rgba(29, 90, 155, 0.1);
+}
+
+.heroHighlightIcon svg {
+  width: 26px;
+  height: 26px;
+}
+
+.heroHighlightCopy {
+  display: grid;
+  gap: 8px;
+}
+
+.heroHighlightEyebrow {
+  color: #64748b;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.heroHighlightCopy h2 {
+  margin: 0;
+  color: #052d2f;
+  font-family: "Plus Jakarta Sans", var(--font-headline), sans-serif;
+  font-size: clamp(1rem, 1.3vw, 1.35rem);
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.heroHighlightCopy p {
+  margin: 0;
+  color: #475569;
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+.programs,
+.news {
+  background: #fff;
+  padding: 90px 0 80px;
+}
+
+.alumni,
+.achievements {
+  background: #f8faff;
+  padding: 80px 0;
+}
+
+.gallery {
+  padding: 80px 0;
+}
+
+.programGrid,
+.achievementGrid,
+.newsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.newsStack {
+  display: grid;
+  gap: 40px;
+}
+
+.newsBlock {
+  display: grid;
+  gap: 24px;
+}
+
+.newsBlock + .newsBlock {
+  padding-top: 40px;
+  border-top: 1px solid rgba(20, 35, 59, 0.08);
+}
+
+.newsBlockHeading {
+  margin-bottom: 0;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+}
+
+.programCard {
+  position: relative;
+  display: block;
+  min-height: 100%;
+  min-height: 380px;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid rgba(18, 32, 73, 0.08);
+  background: #13254b;
+  box-shadow: 0 18px 48px rgba(15, 23, 42, 0.12);
+  isolation: isolate;
+  transition:
+    transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.programCard:hover,
+.programCard:focus-visible,
+.newsCard:hover,
+.achievementCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(45, 55, 137, 0.14);
+}
+
+.programCardBlue {
+  border-color: rgba(37, 59, 128, 0.16);
+}
+
+.programCardOrange {
+  border-color: rgba(240, 139, 43, 0.24);
+}
+
+.programCardGold {
+  border-color: rgba(202, 151, 58, 0.22);
+}
+
+.programCardMedia,
+.programCardScrim,
+.programCardTitle,
+.programCardOverlay {
+  position: absolute;
+  inset: 0;
+}
+
+.programCardMedia {
+  z-index: 0;
+}
+
+.programCardScrim {
+  z-index: 1;
+  background:
+    linear-gradient(180deg, rgba(8, 15, 32, 0.08) 0%, rgba(8, 15, 32, 0.18) 36%, rgba(5, 10, 22, 0.78) 100%);
+}
+
+.programIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+  backdrop-filter: blur(6px);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.programCardTitle {
+  z-index: 2;
+  inset: auto 20px 20px 20px;
+  display: grid;
+  gap: 12px;
+  align-content: end;
+  transition:
+    transform 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 240ms ease;
+}
+
+.programCardTitle h3 {
+  margin: 0;
+  color: #fff;
+  font-family: "Plus Jakarta Sans", var(--font-headline), sans-serif;
+  font-size: clamp(1.35rem, 1.8vw, 2rem);
+  font-weight: 700;
+  line-height: 1.04;
+}
+
+.programCardOverlay {
+  z-index: 3;
+  display: inline-flex;
+  align-items: end;
+  padding: 20px;
+  background: linear-gradient(180deg, rgba(4, 10, 24, 0.06) 0%, rgba(4, 10, 24, 0.78) 38%, rgba(4, 10, 24, 0.96) 100%);
+  transform: translateY(64%);
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.programCardOverlayInner {
+  display: grid;
+  gap: 12px;
+  width: 100%;
+  transform: translateY(44px);
+  opacity: 0;
+  transition:
+    transform 460ms cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 280ms ease;
+}
+
+.programCardTag {
+  display: inline-flex;
+  width: fit-content;
+  min-height: 28px;
+  align-items: center;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.programCardOverlay h3,
+.newsCard h3,
+.achievementCopy h3,
+.alumniDestinations h3 {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", var(--font-headline), sans-serif;
+  font-size: clamp(1rem, 1.25vw, 1.35rem);
+  font-weight: 700;
+  color: #fff;
+}
+
+.programCardOverlay p,
+.newsCard p,
+.achievementCopy p,
+.partnerChip p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.programCardLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  color: #ffd65b;
+  font-weight: 700;
+}
+
+.programCard:is(:hover, :focus-visible, :focus-within) .programCardOverlay {
+  transform: translateY(0);
+}
+
+.programCard:is(:hover, :focus-visible, :focus-within) .programCardOverlayInner {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.programCard:is(:hover, :focus-visible, :focus-within) .programCardTitle {
+  opacity: 0;
+  transform: translateY(28px);
+}
+
+.programCard:focus-visible {
+  outline: 3px solid rgba(255, 214, 91, 0.95);
+  outline-offset: 4px;
+}
+
+@media (hover: none), (pointer: coarse) {
+  .programCard {
+    min-height: 380px;
+  }
+
+  .programCardOverlay {
+    transform: translateY(0);
+  }
+
+  .programCardOverlayInner {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  .programCardTitle {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .programCard,
+  .programCardTitle,
+  .programCardOverlay {
+    transition: none;
+  }
+
+  .achievementTrack {
+    animation: none;
+  }
+}
+
+.alumniGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: 40px;
+  align-items: start;
+}
+
+.alumniChartCard,
+.alumniDestinations {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+/* Donut chart + inline legend side-by-side */
+.donutShell {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.donutChart {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: min(100%, 400px);
+  aspect-ratio: 1;
+  border-radius: 999px;
+}
+
+.donutCenter {
+  display: grid;
+  place-items: center;
+  width: 56%;
+  aspect-ratio: 1;
+  border-radius: 999px;
+  background: #f8faff;
+  text-align: center;
+  box-shadow: inset 0 0 0 1px rgba(45, 55, 137, 0.06);
+}
+
+.donutCenter strong {
+  color: var(--accent-dark);
+  font-family: "Plus Jakarta Sans", var(--font-headline), sans-serif;
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.donutCenter span,
+.emptyCopy {
+  color: #64748b;
+  font-size: 0.8rem;
+}
+
+.donutLegend {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+  min-width: 0;
+  align-content: center;
+  justify-content: center;
+}
+
+.donutLegendItem {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 7px;
+}
+
+.donutLegendItem .donutLegendCount {
+  font-family: "Plus Jakarta Sans", var(--font-headline), sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent-dark);
+  line-height: 1;
+}
+
+.donutLegendItem .donutLegendLabel {
+  font-size: 0.65rem;
+  color: #64748b;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.donutLegendDotRow {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 1px;
+}
+
+.donutSwatch {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+}
+
+.destinationList {
+  display: grid;
+  gap: 16px;
+}
+
+.destinationRow {
+  display: grid;
+  gap: 8px;
+}
+
+.destinationLabel {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  align-items: center;
+}
+
+.destinationLabel span {
+  color: var(--ink);
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.destinationLabel strong {
+  color: var(--accent-dark);
+  font-weight: 600;
+}
+
+.destinationBar {
+  height: 10px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #dbe5f5;
+}
+
+.destinationBar span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #253b80, #f08b2b);
+}
+
+.alumniQuickstats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.alumniStat {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  padding: 16px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(45, 55, 137, 0.08);
+  text-align: center;
+}
+
+.alumniStat strong {
+  font-family: "Plus Jakarta Sans", var(--font-headline), sans-serif;
+  font-size: 1.5rem;
+  color: var(--ink);
+  line-height: 1;
+}
+
+.alumniStat p {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.galleryGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-auto-rows: 200px;
+  gap: 16px;
+}
+
+.galleryCard {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+.galleryCardTall {
+  grid-row: span 2;
+}
+
+.galleryOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  color: white;
+  background: rgba(14, 23, 56, 0.6);
+  opacity: 0;
+  transition: opacity 300ms ease;
+}
+
+.galleryCard:hover .galleryOverlay {
+  opacity: 1;
+}
+
+.achievementMarquee {
+  position: relative;
+  overflow: hidden;
+}
+
+.achievementMarquee::before,
+.achievementMarquee::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 72px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.achievementMarquee::before {
+  left: 0;
+  background: linear-gradient(90deg, #f8faff, transparent);
+}
+
+.achievementMarquee::after {
+  right: 0;
+  background: linear-gradient(270deg, #f8faff, transparent);
+}
+
+.achievementTrack {
+  display: flex;
+  width: max-content;
+  gap: 22px;
+  animation: achievementMarquee 30s linear infinite;
+  will-change: transform;
+}
+
+.achievementMarquee:is(:hover, :focus-within) .achievementTrack {
+  animation-play-state: paused;
+}
+
+.achievementCard,
+.newsCard {
+  overflow: hidden;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(45, 55, 137, 0.08);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.achievementCard {
+  flex: 0 0 min(300px, calc(100vw - 72px));
+}
+
+.achievementMedia,
+.newsMedia {
+  position: relative;
+  min-height: 232px;
+}
+
+.achievementBadge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  display: inline-flex;
+  min-height: 28px;
+  align-items: center;
+  padding: 0 12px;
+  border-radius: 999px;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: #253b80;
+}
+
+.achievementBadgeOrange {
+  background: #f08b2b;
+}
+
+.achievementBadgeGreen {
+  background: #2fa86f;
+}
+
+@keyframes achievementMarquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(calc(-50% - 11px));
+  }
+}
+
+.achievementCopy,
+.newsCopy {
+  display: grid;
+  gap: 12px;
+  padding: 24px;
+}
+
+.achievementCopy {
+  grid-template-columns: 52px 1fr;
+  align-items: start;
+}
+
+.achievementIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: #fff0e2;
+  color: var(--accent);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.newsMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.newsDate {
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.newsCategory {
+  display: inline-flex;
+  min-height: 24px;
+  align-items: center;
+  padding: 0 10px;
+  border-radius: 999px;
+  background: #fff0e2;
+  color: var(--accent);
+  font-size: 0.74rem;
+  font-weight: 500;
+}
+
+.partners {
+  padding: 56px 0;
+  border-top: 1px solid rgba(20, 35, 59, 0.08);
+  border-bottom: 1px solid rgba(20, 35, 59, 0.08);
+  background: #fff;
+}
+
+.partnersMarquee {
+  position: relative;
+  overflow: hidden;
+}
+
+.partnersMarquee::before,
+.partnersMarquee::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 80px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.partnersMarquee::before {
+  left: 0;
+  background: linear-gradient(90deg, #fff, transparent);
+}
+
+.partnersMarquee::after {
+  right: 0;
+  background: linear-gradient(270deg, #fff, transparent);
+}
+
+.partnersTrack {
+  display: flex;
+  width: max-content;
+  gap: 16px;
+  padding: 4px 18px;
+  animation: partnerMarquee 30s linear infinite;
+}
+
+.partnerChip {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 12px;
+  min-width: 240px;
+  padding: 12px 20px;
+  border-radius: 12px;
+  background: #eef3fb;
+  filter: grayscale(1);
+  transition: filter 300ms ease, background-color 300ms ease;
+}
+
+.partnerChip:hover {
+  filter: grayscale(0);
+  background: #e5edf9;
+}
+
+.partnerMark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: #2d3789;
+  color: white;
+  font-family: "Plus Jakarta Sans", var(--font-headline), sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.partnerChip strong {
+  display: block;
+  margin-bottom: 0;
+  color: #2d3789;
+  font-family: "Inter", var(--font-body), sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+@keyframes partnerMarquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.cta {
+  padding: 72px 0 88px;
+  background:
+    linear-gradient(180deg, #2f9457 0 14px, transparent 14px),
+    linear-gradient(180deg, #ffffff 0%, #f7fbf8 100%);
+}
+
+.ctaPanel {
+  max-width: 90rem;
+  margin: 0 auto;
+  padding: 0;
+  border-radius: 0;
+  color: #0a3f2a;
+  text-align: left;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.locationLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(320px, 1.05fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.locationInfo {
+  display: grid;
+  gap: 24px;
+}
+
+.locationInfo h2 {
+  margin: 0;
+  color: #0a4a2f;
+  font-family: "Plus Jakarta Sans", var(--font-headline), sans-serif;
+  font-size: clamp(2.7rem, 6vw, 4.6rem);
+  font-weight: 800;
+  line-height: 0.98;
+}
+
+.locationMeta {
+  display: grid;
+  gap: 14px;
+}
+
+.locationMeta p {
+  margin: 0;
+  color: #083c27;
+  font-size: clamp(1rem, 1.6vw, 1.1rem);
+  line-height: 1.55;
+}
+
+.locationMapCard {
+  position: relative;
+}
+
+.mapOpenButton {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 18px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #2463d1;
+  font-weight: 700;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.14);
+  backdrop-filter: blur(8px);
+}
+
+.mapOpenButton:hover {
+  background: #ffffff;
+}
+
+.locationMap {
+  width: 100%;
+  height: clamp(320px, 34vw, 380px);
+  border-radius: 0;
+  overflow: hidden;
+  box-shadow: 0 18px 48px rgba(15, 23, 42, 0.14);
+}
+
+.locationMap iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+@media (min-width: 900px) {
+  .locationMap {
+    height: 380px;
+  }
+}
+
+.ctaButton {
+  min-height: 54px;
+  padding: 0 32px;
+  gap: 10px;
+  border-radius: 12px;
+  font-family: "Inter", var(--font-body), sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  background: #f08519;
+  color: #fff;
+  box-shadow: 0 10px 30px rgba(240, 133, 25, 0.28);
+  transition: transform 200ms ease, background-color 200ms ease, box-shadow 200ms ease;
+}
+
+.ctaButton:hover {
+  transform: scale(1.05);
+  background: #db7414;
+}
+
+@media (max-width: 1100px) {
+  .heroHighlightsShell {
+    margin-top: -10px;
+  }
+
+  .heroHighlightsCard {
+    grid-template-columns: 1fr;
+  }
+
+  .heroHighlightItem + .heroHighlightItem::before {
+    left: 32px;
+    right: 32px;
+    top: 0;
+    bottom: auto;
+    width: auto;
+    height: 1px;
+  }
+
+  .achievementGrid,
+  .newsGrid,
+  .galleryGrid,
+  .alumniGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .achievementTrack {
+    gap: 22px;
+  }
+
+  .galleryGrid {
+    grid-auto-rows: 240px;
+  }
+
+  .galleryCardTall {
+    grid-row: span 1;
+  }
+
+  .alumniQuickstats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .locationLayout {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 720px) {
+  .heroHighlightsShell {
+    margin-top: 12px;
+    margin-bottom: 0;
+  }
+
+  .heroHighlightsCard {
+    border-radius: 22px;
+  }
+
+  .heroHighlightItem {
+    grid-template-columns: 1fr;
+    justify-items: start;
+    min-height: 0;
+    padding: 16px 16px;
+  }
+
+  .heroHighlightIcon {
+    width: 46px;
+    height: 46px;
+    border-radius: 13px;
+  }
+
+  .heroHighlightIcon svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .programs {
+    padding-top: 82px;
+  }
+
+  .alumniQuickstats,
+  .achievementGrid,
+  .newsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .achievementMarquee::before,
+  .achievementMarquee::after {
+    width: 28px;
+  }
+
+  .achievementTrack {
+    gap: 18px;
+  }
+
+  .achievementCard {
+    flex-basis: min(300px, calc(100vw - 48px));
+  }
+
+  .achievementCopy {
+    grid-template-columns: 1fr;
+  }
+
+  .partnerChip {
+    min-width: 230px;
+  }
+
+  .sectionHeading {
+    margin-bottom: 40px;
+  }
+
+  .galleryHeading {
+    align-items: flex-start;
+  }
+
+  .cta {
+    padding: 56px 0 72px;
+  }
+
+  .locationInfo h2 {
+    font-size: clamp(2.2rem, 12vw, 3.2rem);
+  }
+
+  .mapOpenButton {
+    top: 12px;
+    left: 12px;
+    min-height: 44px;
+    padding: 0 14px;
+  }
+
+  .locationMap {
+    height: 320px;
+  }
+}

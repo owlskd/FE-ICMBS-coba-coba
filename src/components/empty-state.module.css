@@ -1,0 +1,11 @@
+.card {
+  padding: 36px 24px;
+  border-radius: 28px;
+  border: 1px dashed rgba(20, 35, 59, 0.16);
+  background: rgba(255, 255, 255, 0.94);
+  text-align: center;
+}
+
+.title {
+  margin: 0 0 10px;
+}

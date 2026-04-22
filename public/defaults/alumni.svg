@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <rect width="1000" height="1000" fill="#efe8da"/>
+  <circle cx="500" cy="360" r="170" fill="#213a78" fill-opacity=".18"/>
+  <path d="M260 820c28-144 136-220 240-220s212 76 240 220" fill="#213a78" fill-opacity=".22"/>
+  <text x="500" y="930" text-anchor="middle" fill="#213a78" font-size="44" font-family="Georgia, serif">Alumni</text>
+</svg>

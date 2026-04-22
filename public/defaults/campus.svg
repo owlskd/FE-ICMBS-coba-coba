@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#efe8da"/>
+  <rect x="180" y="280" width="1240" height="420" rx="28" fill="#213a78"/>
+  <rect x="270" y="360" width="150" height="150" fill="#fffdfa" fill-opacity=".16"/>
+  <rect x="500" y="360" width="150" height="150" fill="#fffdfa" fill-opacity=".16"/>
+  <rect x="730" y="360" width="150" height="150" fill="#fffdfa" fill-opacity=".16"/>
+  <rect x="960" y="360" width="150" height="150" fill="#fffdfa" fill-opacity=".16"/>
+  <text x="180" y="180" fill="#213a78" font-size="66" font-family="Georgia, serif">Lingkungan Sekolah</text>
+</svg>

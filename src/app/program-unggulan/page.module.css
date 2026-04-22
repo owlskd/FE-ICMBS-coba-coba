@@ -1,0 +1,436 @@
+/**
+ * program-unggulan/page.module.css
+ *
+ * Scoped styles for the Program Unggulan (Featured Programs) page.
+ *
+ * Layout overview:
+ *  1. Dark hero — full-width gradient section, centered text + badge
+ *  2. Program blocks — 3 alternating content sections (MKB, MKS, MKL)
+ *     Each block: coloured background, 2-column grid (content | visual)
+ *  3. Activity grid — 2×2 grid of activity chips per program
+ *
+ * Colour palette follows the Frontend reference (Frontend/app/src/pages/ProgramUnggulan.tsx):
+ *  MKB — navy (#213a78)
+ *  MKS — orange (#d5662f)
+ *  MKL — navy-500 (#3457a6)
+ */
+
+/* ── Dark hero ──────────────────────────────────────────────────────────── */
+
+.hero {
+  padding: 88px 0;
+  background: linear-gradient(135deg, #213a78, #0f1a3a);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle dot-grid texture (generated via inline SVG data URI — no external req) */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.08;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.4' fill-rule='evenodd'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.heroBadge {
+  display: inline-block;
+  padding: 6px 18px;
+  margin-bottom: 20px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 165, 80, 0.4);
+  color: #ffb070;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.heroTitle {
+  margin: 0 0 20px;
+  color: #ffffff;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  line-height: 1.1;
+  position: relative;
+}
+
+.heroSubtitle {
+  max-width: 660px;
+  margin: 0 auto;
+  color: rgba(200, 215, 255, 0.82);
+  font-size: 1.05rem;
+  line-height: 1.78;
+  position: relative;
+}
+
+/* ── Program blocks ─────────────────────────────────────────────────────── */
+
+.programBlock {
+  padding: 64px 0;
+}
+
+.programBlock:nth-child(even) {
+  background: #f3f6fd;
+}
+
+/** 2-column grid: content | visual */
+.programInner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+/** Reverse column order on even blocks (alternating layout) */
+.programInner.reversed .programContent {
+  order: 2;
+}
+
+.programInner.reversed .programVisual {
+  order: 1;
+}
+
+/* ── Program icon ───────────────────────────────────────────────────────── */
+
+.programIconWrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 68px;
+  height: 68px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.programIconWrap.navy {
+  background: #213a78;
+}
+
+.programIconWrap.orange {
+  background: #d5662f;
+}
+
+.programIconWrap.blue {
+  background: #3457a6;
+}
+
+.programIconWrap svg {
+  width: 34px;
+  height: 34px;
+  color: #ffffff;
+}
+
+/* ── Program copy ───────────────────────────────────────────────────────── */
+
+.programTitle {
+  margin: 0 0 14px;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  line-height: 1.15;
+}
+
+.programDesc {
+  margin: 0 0 28px;
+  color: var(--muted);
+  line-height: 1.78;
+  font-size: 1.02rem;
+}
+
+/* ── Activities grid ────────────────────────────────────────────────────── */
+
+.activitiesLabel {
+  margin: 0 0 14px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.activitiesGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.activityChip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(20, 35, 59, 0.08);
+  box-shadow: 0 4px 14px rgba(20, 35, 59, 0.06);
+}
+
+.activityIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  font-weight: 800;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+}
+
+.activityIcon.navy { background: rgba(33, 58, 120, 0.12); color: #213a78; }
+.activityIcon.orange { background: rgba(213, 102, 47, 0.14); color: #d5662f; }
+.activityIcon.blue { background: rgba(52, 87, 166, 0.12); color: #3457a6; }
+
+.activityName {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+/* ── Program visual (coloured gradient box) ─────────────────────────────── */
+
+.programVisual {
+  border-radius: 28px;
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.programVisual.navy {
+  background: linear-gradient(135deg, #213a78, #0f1a3a);
+}
+
+.programVisual.orange {
+  background: linear-gradient(135deg, #d5662f, #bb4e1a);
+}
+
+.programVisual.blue {
+  background: linear-gradient(135deg, #3457a6, #213a78);
+}
+
+.programVisualInner {
+  padding: 40px;
+}
+
+.programVisualIcon {
+  width: 88px;
+  height: 88px;
+  color: rgba(255, 255, 255, 0.25);
+  margin: 0 auto 20px;
+}
+
+.programVisualId {
+  margin: 0 0 10px;
+  color: #ffffff;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.programVisualLabel {
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* ── Backend data sections ──────────────────────────────────────────────── */
+
+.dataSection {
+  margin-top: 40px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(20, 35, 59, 0.08);
+}
+
+.dataSectionLabel {
+  margin: 0 0 16px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+/* Achievements scroll row */
+.achievementScroll {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.featureCard {
+  overflow: hidden;
+  border-radius: 24px;
+  border: 1px solid rgba(20, 35, 59, 0.08);
+  background: white;
+  box-shadow: 0 10px 30px rgba(20, 35, 59, 0.07);
+}
+
+.featureThumb {
+  position: relative;
+  min-height: 200px;
+}
+
+.featureThumb::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(15, 24, 45, 0.04), rgba(15, 24, 45, 0.62));
+}
+
+.cardPill {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 0 12px;
+  border-radius: 999px;
+  color: white;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.cardPillNavy { background: rgba(33, 58, 120, 0.9); }
+.cardPillOrange { background: rgba(213, 102, 47, 0.9); }
+
+.cardCopy {
+  padding: 16px 18px 20px;
+}
+
+.cardCopy h3 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+}
+
+.cardCopy p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+/* Leadership cards grid (2 col) */
+.leadershipGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+}
+
+.panel {
+  display: grid;
+  gap: 18px;
+  padding: 28px;
+  border-radius: 24px;
+  border: 1px solid rgba(20, 35, 59, 0.08);
+  background: white;
+  box-shadow: 0 10px 30px rgba(20, 35, 59, 0.07);
+}
+
+.panelHead {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.panelIcon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 16px;
+  font-weight: 800;
+  font-size: 0.82rem;
+}
+
+.panelIconBlue { background: rgba(33, 58, 120, 0.12); color: #213a78; }
+.panelIconOrange { background: rgba(213, 102, 47, 0.14); color: #d5662f; }
+
+.factList {
+  display: grid;
+  gap: 10px;
+}
+
+.factListRow {
+  display: grid;
+  gap: 4px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #f7f8fc;
+}
+
+.factListRow span {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.factListRow strong {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.panel p {
+  color: var(--muted);
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* Empty state */
+.emptyCard {
+  padding: 36px 24px;
+  border-radius: 24px;
+  border: 1px dashed rgba(20, 35, 59, 0.16);
+  background: rgba(255, 255, 255, 0.94);
+  text-align: center;
+}
+
+.emptyCard h3 {
+  margin: 0 0 10px;
+}
+
+/* MKL programs grid */
+.mklGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 18px;
+}
+
+/* ── Responsive ─────────────────────────────────────────────────────────── */
+
+@media (max-width: 960px) {
+  .programInner,
+  .programInner.reversed .programContent,
+  .programInner.reversed .programVisual {
+    grid-template-columns: 1fr;
+    order: unset;
+  }
+
+  .programInner.reversed .programContent { order: 1; }
+  .programInner.reversed .programVisual { order: 2; }
+
+  .programVisual {
+    aspect-ratio: 16 / 7;
+  }
+
+  .leadershipGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .activitiesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 64px 0;
+  }
+}

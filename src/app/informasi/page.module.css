@@ -1,0 +1,79 @@
+.hero {
+  padding-top: 36px;
+}
+
+.heroGrid {
+  display: grid;
+  grid-template-columns: 1.06fr 0.94fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.heroCopy,
+.heroStack {
+  display: grid;
+  gap: 20px;
+}
+
+.heroTitle {
+  margin: 0;
+  font-size: clamp(2.8rem, 5vw, 5rem);
+  line-height: 0.98;
+}
+
+.heroDescription {
+  max-width: 680px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+
+.statGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.statCard,
+.highlightCard {
+  border-radius: 28px;
+  border: 1px solid rgba(20, 35, 59, 0.08);
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 14px 36px rgba(20, 35, 59, 0.08);
+}
+
+.statCard {
+  padding: 22px;
+}
+
+.statCard strong {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--accent-dark);
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.statCard span,
+.highlightCard p {
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.highlightCard {
+  padding: 28px;
+}
+
+.highlightCard h2 {
+  margin: 0;
+  font-size: 1.8rem;
+  line-height: 1.1;
+}
+
+@media (max-width: 960px) {
+  .heroGrid,
+  .statGrid {
+    grid-template-columns: 1fr;
+  }
+}

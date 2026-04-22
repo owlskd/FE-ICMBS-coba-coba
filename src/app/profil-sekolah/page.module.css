@@ -1,0 +1,517 @@
+/**
+ * profil-sekolah/page.module.css
+ *
+ * Scoped styles for the Profil Sekolah (School Profile) page.
+ *
+ * Layout overview:
+ *   1. Dark hero — gradient, centered text, label badge
+ *   2. Sticky sub-nav — section anchor tabs
+ *   3. #tentang — 2-col: image left | copy + keunggulan list right
+ *   4. #visi-misi — alternate bg, 2-col cards side-by-side
+ *   5. #sejarah — vertical alternating timeline
+ *   6. #sambutan — 2-col: principal photo left | greeting right
+ *   7. #video-sekolah — centered video player(s)
+ *   8. #fasilitas — 4-col image grid with overlay
+ *
+ * Matches Frontend/app/src/pages/ProfilSekolah.tsx structure.
+ */
+
+/* ── 1. Dark hero ───────────────────────────────────────────────────────── */
+
+.hero {
+  padding: 100px 0 72px;
+  background: linear-gradient(135deg, #213a78, #0f1a3a);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Subtle dot-grid pattern (inline data URI — no external request) */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.07;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23ffffff' fill-opacity='0.4' fill-rule='evenodd'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.heroBadge {
+  display: inline-block;
+  padding: 5px 16px;
+  margin-bottom: 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 165, 80, 0.4);
+  color: #ffb070;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.heroTitle {
+  margin: 0 0 16px;
+  color: #ffffff;
+  font-size: clamp(2rem, 4.5vw, 3.6rem);
+  line-height: 1.1;
+  position: relative;
+}
+
+.heroSubtitle {
+  max-width: 680px;
+  margin: 0 auto;
+  color: rgba(200, 215, 255, 0.8);
+  font-size: 1.05rem;
+  line-height: 1.78;
+  position: relative;
+}
+
+/* ── 2. Sticky sub-nav ─────────────────────────────────────────────────── */
+
+.subNav {
+  position: sticky;
+  top: 72px; /* sits just below the main site-header */
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.97);
+  border-bottom: 1px solid rgba(20, 35, 59, 0.08);
+  box-shadow: 0 2px 12px rgba(20, 35, 59, 0.05);
+}
+
+.subNavList {
+  display: flex;
+  gap: 4px;
+  padding: 6px 0;
+  overflow-x: auto;
+  /* Hide scrollbar on overflow-X but keep scroll gesture */
+  scrollbar-width: none;
+}
+
+.subNavList::-webkit-scrollbar {
+  display: none;
+}
+
+.subNavLink {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 16px;
+  border-radius: 10px;
+  white-space: nowrap;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #5f6c80;
+  text-decoration: none;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.subNavLink:hover {
+  background: rgba(33, 58, 120, 0.07);
+  color: #213a78;
+}
+
+/* ── 3. Section: Tentang ────────────────────────────────────────────────── */
+
+.tentangGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.tentangMedia {
+  position: relative;
+  min-height: 420px;
+  overflow: hidden;
+  border-radius: 28px;
+  background: linear-gradient(135deg, #d9d1c4, #efe8da);
+  box-shadow: 0 18px 45px rgba(20, 35, 59, 0.1);
+}
+
+.tentangCopy {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.tentangTitle {
+  margin: 0;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  line-height: 1.15;
+}
+
+.tentangDesc {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.78;
+}
+
+.keunggulanList {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.keunggulanItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.keunggulanCheck {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin-top: 1px;
+  color: #d5662f;
+}
+
+.keunggulanText {
+  font-size: 0.93rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* ── 4. Section: Visi Misi ──────────────────────────────────────────────── */
+
+.visiMisiGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.visiCard {
+  padding: 32px;
+  border-radius: 24px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(20, 35, 59, 0.07);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.visiCard.accentNavy {
+  border-left: 4px solid #213a78;
+}
+
+.visiCard.accentOrange {
+  border-left: 4px solid #d5662f;
+}
+
+.visiCardTitle {
+  margin: 0;
+  font-size: 1.2rem;
+  color: #213a78;
+}
+
+.visiCardText {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.78;
+}
+
+.misiList {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.misiItem {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+.misiNumber {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: rgba(213, 102, 47, 0.12);
+  color: #d5662f;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.misiText {
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.65;
+  margin: 2px 0 0;
+}
+
+/* ── 5. Section: Sejarah (Timeline) ─────────────────────────────────────── */
+
+.timeline {
+  position: relative;
+  padding: 8px 0;
+}
+
+/* Vertical centre line */
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgba(33, 58, 120, 0.15);
+  transform: translateX(-50%);
+}
+
+.timelineItem {
+  display: flex;
+  gap: 0;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+/* Alternating: even items are right-aligned */
+.timelineItem.left {
+  flex-direction: row;
+  justify-content: flex-start;
+}
+
+.timelineItem.right {
+  flex-direction: row-reverse;
+  justify-content: flex-start;
+}
+
+/* Orange dot on the centre line */
+.timelineDot {
+  position: absolute;
+  left: 50%;
+  top: 6px;
+  transform: translateX(-50%);
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: #d5662f;
+  border: 3px solid white;
+  box-shadow: 0 0 0 2px rgba(213, 102, 47, 0.3);
+  z-index: 1;
+  flex-shrink: 0;
+}
+
+.timelineContent {
+  width: calc(50% - 32px);
+}
+
+.timelineItem.left .timelineContent {
+  text-align: right;
+  padding-right: 28px;
+}
+
+.timelineItem.right .timelineContent {
+  text-align: left;
+  padding-left: 28px;
+}
+
+.timelineYear {
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: 8px;
+  background: #213a78;
+  color: white;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.timelineEvent {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.93rem;
+  line-height: 1.65;
+}
+
+/* ── 6. Section: Sambutan kepala sekolah ────────────────────────────────── */
+
+.sambutan {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: stretch;
+}
+
+.sambutan .principalMedia {
+  position: relative;
+  min-height: 420px;
+  overflow: hidden;
+  border-radius: 28px;
+  background: linear-gradient(135deg, #d9d1c4, #efe8da);
+  box-shadow: 0 18px 45px rgba(20, 35, 59, 0.1);
+}
+
+.principalOverlay {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  padding: 24px;
+  background: linear-gradient(180deg, rgba(15, 24, 45, 0.04), rgba(15, 24, 45, 0.82));
+  color: white;
+}
+
+.principalName {
+  margin: 0 0 4px;
+  font-size: 1.1rem;
+}
+
+.principalPos {
+  margin: 0;
+  font-size: 0.82rem;
+  opacity: 0.78;
+}
+
+.sambutan .principalCopy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+}
+
+.sambutan .principalCopy blockquote {
+  margin: 0;
+  padding-left: 16px;
+  border-left: 3px solid #d5662f;
+  color: var(--muted);
+  line-height: 1.78;
+  font-style: italic;
+}
+
+/* ── 7. Section: Video Sekolah ──────────────────────────────────────────── */
+
+.videoCard {
+  overflow: hidden;
+  border-radius: 24px;
+  border: 1px solid rgba(20, 35, 59, 0.08);
+  background: white;
+  box-shadow: 0 10px 30px rgba(20, 35, 59, 0.07);
+}
+
+.videoThumb {
+  position: relative;
+  min-height: 260px;
+}
+
+.videoCopy {
+  padding: 20px 22px;
+  display: grid;
+  gap: 8px;
+}
+
+.videoCopy h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.videoCopy p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+/* ── 8. Section: Fasilitas ──────────────────────────────────────────────── */
+
+.fasilitasGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.fasilitasCard {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  aspect-ratio: 4 / 3;
+}
+
+.fasilitasCard::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(15, 24, 45, 0.06), rgba(15, 24, 45, 0.72));
+}
+
+.fasilitasOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+}
+
+.fasilitasIconWrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: rgba(213, 102, 47, 0.85);
+  flex-shrink: 0;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.fasilitasName {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+/* ── Responsive ─────────────────────────────────────────────────────────── */
+
+@media (max-width: 960px) {
+  .tentangGrid,
+  .visiMisiGrid,
+  .sambutan {
+    grid-template-columns: 1fr;
+  }
+
+  .fasilitasGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .timeline::before {
+    left: 16px;
+  }
+
+  .timelineItem.left,
+  .timelineItem.right {
+    flex-direction: row;
+    justify-content: flex-start;
+  }
+
+  .timelineItem .timelineContent {
+    width: 100%;
+    text-align: left;
+    padding-left: 44px;
+    padding-right: 0;
+  }
+
+  .timelineDot {
+    left: 16px;
+    transform: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .fasilitasGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero {
+    padding: 72px 0 56px;
+  }
+}

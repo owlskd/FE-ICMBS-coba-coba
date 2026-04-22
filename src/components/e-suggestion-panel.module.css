@@ -1,0 +1,92 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 24px;
+}
+
+.side,
+.form,
+.contactList {
+  display: grid;
+  gap: 18px;
+}
+
+.formCard,
+.contactCard,
+.mapCard {
+  padding: 24px;
+}
+
+.cardHead {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.cardHead h2,
+.mapCard h3 {
+  margin: 0;
+}
+
+.cardHead p,
+.contactItem p,
+.mapCard p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+}
+
+.field span,
+.contactItem strong {
+  color: var(--ink);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  min-height: 52px;
+  border: 1px solid rgba(20, 35, 59, 0.12);
+  border-radius: 18px;
+  background: #f8f9fc;
+  padding: 14px 16px;
+  color: var(--ink);
+  font: inherit;
+}
+
+.field textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.contactItem {
+  display: grid;
+  gap: 8px;
+  padding: 16px 0;
+  border-top: 1px solid rgba(20, 35, 59, 0.08);
+}
+
+.contactItem:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+@media (max-width: 960px) {
+  .layout,
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#fffdfa"/>
+  <rect x="120" y="150" width="280" height="520" rx="26" fill="#213a78"/>
+  <rect x="460" y="150" width="280" height="520" rx="26" fill="#d5662f"/>
+  <rect x="800" y="150" width="280" height="520" rx="26" fill="#14233b"/>
+  <text x="120" y="790" fill="#213a78" font-size="52" font-family="Georgia, serif">Galeri Sekolah</text>
+</svg>

@@ -1,0 +1,139 @@
+.heroBanner {
+  --hero-shell-height: 100svh;
+  position: relative;
+  min-height: var(--hero-shell-height);
+  margin-top: -92px;
+  padding: 92px 0 0;
+  overflow: hidden;
+}
+
+.heroBackground,
+.heroImageLayer,
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+}
+
+.heroImageLayer {
+  opacity: 0;
+}
+
+.heroImageLayerActive {
+  opacity: 1;
+}
+
+.heroOverlay {
+  background:
+    linear-gradient(180deg, rgba(14, 23, 56, 0.35), rgba(14, 23, 56, 0.1) 44%, rgba(14, 23, 56, 0.45)),
+    linear-gradient(120deg, rgba(14, 23, 56, 0.05), rgba(240, 133, 25, 0.04));
+}
+
+.heroContent {
+  position: relative;
+  z-index: 2;
+  min-height: calc(var(--hero-shell-height) - 92px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heroCopyShell {
+  width: min(48rem, 100%);
+  margin: 0 auto;
+}
+
+.heroCopy {
+  display: grid;
+  max-width: 48rem;
+  margin: 0 auto;
+  gap: 20px;
+  text-align: center;
+  color: white;
+  font-family: "Inter", var(--font-body), sans-serif;
+}
+
+.heroSchoolTag {
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  margin-inline: auto;
+  padding: 0 20px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.96);
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+}
+
+.heroTagline {
+  max-width: 42rem;
+  margin: 0 auto;
+  color: #f08519;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+.heroCopy h1 {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", var(--font-headline), sans-serif;
+  font-size: clamp(3rem, 6vw, 5.25rem);
+  font-weight: 800;
+  line-height: 1.05;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+.heroLead {
+  max-width: 42rem;
+  margin: 0 auto;
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+
+.heroBottomUi {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 32px;
+  z-index: 3;
+}
+
+.heroSlideIndicators {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.heroSlideIndicator {
+  width: 12px;
+  height: 12px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.48);
+  cursor: pointer;
+  transition: 300ms ease;
+}
+
+.heroSlideIndicatorActive {
+  width: 32px;
+  background: #f08519;
+}
+
+@media (max-width: 720px) {
+  .heroBanner {
+    --hero-shell-height: 100svh;
+    margin-top: -82px;
+    padding-top: 82px;
+  }
+
+  .heroCopy {
+    gap: 14px;
+  }
+
+  .heroBottomUi {
+    bottom: 18px;
+  }
+}

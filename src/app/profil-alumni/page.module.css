@@ -1,0 +1,233 @@
+.hero {
+  padding-top: 36px;
+}
+
+.heroGrid {
+  display: grid;
+  grid-template-columns: 1.06fr 0.94fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.heroCopy,
+.heroStack {
+  display: grid;
+  gap: 20px;
+}
+
+.heroTitle {
+  margin: 0;
+  font-size: clamp(2.8rem, 5vw, 5rem);
+  line-height: 0.98;
+}
+
+.heroDescription {
+  max-width: 680px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+
+.statGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.statCard,
+.highlightCard {
+  border-radius: 28px;
+  border: 1px solid rgba(20, 35, 59, 0.08);
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 14px 36px rgba(20, 35, 59, 0.08);
+}
+
+.statCard {
+  padding: 22px;
+}
+
+.statCard strong {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--accent-dark);
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.statCard span,
+.highlightCard p,
+.cardCopy p,
+.workCard p,
+.quoteCard blockquote {
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.highlightCard {
+  padding: 28px;
+}
+
+.highlightCard h2,
+.mediaOverlay h2 {
+  margin: 0;
+  font-size: 1.8rem;
+  line-height: 1.1;
+}
+
+.detailList {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+}
+
+.detailListRow {
+  display: grid;
+  gap: 4px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  background: #f7f8fc;
+}
+
+.detailList dt {
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.detailList dd {
+  margin: 0;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.mediaCard {
+  position: relative;
+  min-height: 460px;
+  overflow: hidden;
+  border-radius: 32px;
+  background: linear-gradient(135deg, #d9d1c4, #efe8da);
+  box-shadow: 0 18px 45px rgba(20, 35, 59, 0.1);
+}
+
+.mediaOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 28px;
+  color: white;
+  background: linear-gradient(180deg, rgba(15, 24, 45, 0.08), rgba(15, 24, 45, 0.82));
+}
+
+.card {
+  overflow: hidden;
+  border-radius: 28px;
+  border: 1px solid rgba(20, 35, 59, 0.08);
+  background: white;
+  box-shadow: 0 14px 36px rgba(20, 35, 59, 0.08);
+}
+
+.thumb {
+  min-height: 280px;
+  margin: 0;
+}
+
+.cardBadge {
+  position: absolute;
+  left: 18px;
+  bottom: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  padding: 0 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--accent-dark);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.cardCopy {
+  display: grid;
+  gap: 10px;
+  padding: 22px;
+}
+
+.cardMajor {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.cardMeta {
+  display: grid;
+  gap: 6px;
+  padding-top: 4px;
+}
+
+.cardMeta span {
+  color: var(--accent-dark);
+  font-size: 0.85rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.cardMeta strong {
+  color: var(--ink);
+}
+
+.cardCopy blockquote,
+.quoteCard blockquote {
+  margin: 0;
+}
+
+.miniCard,
+.workCard,
+.quoteCard {
+  display: grid;
+  gap: 12px;
+}
+
+.workGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.quoteCard {
+  position: relative;
+  padding-top: 42px;
+}
+
+.quoteMark {
+  position: absolute;
+  top: 18px;
+  left: 24px;
+  margin: 0;
+  color: var(--accent);
+  font-size: 3rem;
+  line-height: 1;
+}
+
+.quoteMeta {
+  display: grid;
+  gap: 4px;
+}
+
+.quoteMeta span {
+  color: var(--accent-dark);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 960px) {
+  .heroGrid,
+  .statGrid,
+  .workGrid {
+    grid-template-columns: 1fr;
+  }
+}

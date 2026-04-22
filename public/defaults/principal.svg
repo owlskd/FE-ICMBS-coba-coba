@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200">
+  <rect width="1000" height="1200" fill="#f6f0e5"/>
+  <circle cx="500" cy="360" r="170" fill="#213a78" fill-opacity=".18"/>
+  <path d="M220 1020c60-190 190-290 280-290s220 100 280 290" fill="#213a78" fill-opacity=".22"/>
+  <text x="500" y="1120" text-anchor="middle" fill="#213a78" font-size="44" font-family="Georgia, serif">Kepala Sekolah</text>
+</svg>
